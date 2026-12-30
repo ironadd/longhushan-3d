@@ -1,8 +1,13 @@
-# 龙虎山 · 鹰潭
+# 龙虎山 · 鹰潭 ｜ Mount Longhu
 
-[浏览器游览](https://ironadd.github.io/longhushan-3d/)　·　[下载 Blender 与 GLB 模型包](https://github.com/ironadd/longhushan-3d/releases/latest/download/longhushan-3d-models.zip)　·　[版本记录](https://github.com/ironadd/longhushan-3d/releases)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/longhushan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/longhushan-3d/releases/latest/download/longhushan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![从桃花洲看仙水岩崖墓](docs/preview.jpg)
+乘竹筏沿泸溪河看仙水岩崖墓，登象鼻山栈道。<br>
+[Ride a bamboo raft](https://ironadd.github.io/longhushan-3d/#raft/walk/3/0) past the cliffs of the Luxi River. At Taohuazhou, look up to find rows of ancient tombs cut into the rock.
+
+[![从桃花洲看仙水岩崖墓](docs/preview.jpg)](https://ironadd.github.io/longhushan-3d/)
+
+[版本记录](https://github.com/ironadd/longhushan-3d/releases)
 
 从正一观前走下码头，搭上[竹筏](https://ironadd.github.io/longhushan-3d/#raft/walk/3/0)，跟着泸溪河绕过蘑菇石和鸬鹚渔排。到桃花洲再抬头，能看见丹崖上的一排排[古越崖墓](https://ironadd.github.io/longhushan-3d/#burials)。在这里可以横渡到临江阁，也可以继续往北，登上[象鼻山栈道](https://ironadd.github.io/longhushan-3d/#arch)。
 
@@ -72,3 +77,21 @@ python tools/stone.py
 项目由 AI 辅助编程与建模，原创代码、程序纹理和原创几何采用 [MIT](LICENSE)。[Three.js](public/THREE-LICENSE.txt) 保留原许可。高程及相关衍生成果单独适用 [Copernicus 数据条款、署名及免责说明](public/DATA.txt)，再分发相关地形和模型时须一并保留。
 
 produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/wuyishan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/wuyishan.webp" alt="武夷山 · Wuyi Mountains"><br><strong>武夷山</strong><br><sub>Wuyi Mountains</sub></a><br><a href="https://github.com/ironadd/wuyishan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/danxiashan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/danxiashan.webp" alt="丹霞山 · Mount Danxia"><br><strong>丹霞山</strong><br><sub>Mount Danxia</sub></a><br><a href="https://github.com/ironadd/danxiashan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/qiyunshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/qiyunshan.webp" alt="齐云山 · Mount Qiyun"><br><strong>齐云山</strong><br><sub>Mount Qiyun</sub></a><br><a href="https://github.com/ironadd/qiyunshan-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
